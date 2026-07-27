@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escuela Alborada</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#F7FCFF;color:#234}
+header{background:#fff;display:flex;align-items:center;position:relative;min-height:72px;padding:4px 10px;border-bottom:2px solid #E9C54D;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+header img{width:58px;height:58px;object-fit:contain;position:absolute;left:10px;top:50%;transform:translateY(-50%)}
+h1{margin:0;color:#1f5ea8;font-size:18px;line-height:1.1;white-space:normal}
+h2{margin:1px 0 0;color:#c79617;font-size:12px;line-height:1}
+.titulo{margin-left:72px;width:calc(100% - 82px);text-align:center}
+.lema{margin-top:2px;color:#555;font-weight:bold;font-size:10px;line-height:1.2}
+main{max-width:520px;margin:auto;padding:6px 12px}
+button{display:block;width:100%;padding:11px;margin:6px 0;border:none;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);font-size:.98rem;text-align:left;cursor:pointer}
+button:hover{background:#f5f9ff}
+footer{text-align:center;margin-top:12px;padding-top:8px;border-top:1px solid #e7d78c}
+.social{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:nowrap}
+.social a{text-decoration:none;color:#2d5ea8;font-weight:bold;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;min-width:70px;text-align:center;vertical-align:top}
+.social img{width:20px;height:20px}
+</style>
+</head>
+<body>
+<header>
+<img src="./206575.png" alt="">
+<div class="titulo">
+<h1>Escuela Alborada<br>de Talagante</h1>
+<div class="lema">Una comunidad de aprendizaje, valores y excelencia.</div>
+</div>
+</header>
+<main>
+
+<button onclick="document.getElementById('horarios').style.display='block'">🕒 Horarios</button>
+
+<div id="horarios" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);overflow:auto;padding:20px;z-index:999">
+<div style="background:#fff;max-width:360px;width:92%;margin:16px auto;padding:14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)">
+<h2 style="margin:0 0 12px;text-align:center;color:#1f5ea8">Horarios de Clases</h2>
+<div style="font-size:13px;line-height:1.45">
+<p><b>Kínder A (mañana)</b><br>Entrada: 08:30<br>Salida normal: 12:30<br>Salida opcional (talleres): 15:15</p>
+<p><b>1°A, 2°A y 2°B (mañana)</b><br>Entrada: 08:30<br>Salida: 13:30</p>
+<p><b>Prekínder A y Kínder B (tarde)</b><br>Ingreso opcional (talleres): 11:00<br>Ingreso normal: 13:45<br>Salida: 17:45</p>
+<p><b>1°B y 2°C (tarde)</b><br>Entrada: 13:45<br>Salida: 18:40</p>
+<p><b>3° a 8° Básico</b><br>Entrada: 08:30<br>Salida lunes a jueves: 15:50<br>Salida viernes: 13:40</p>
+</div>
+<div style="text-align:center"><button onclick="document.getElementById('horarios').style.display='none'">Cerrar</button></div>
+</div></div>
+
+<button onclick="window.open('https://wa.me/56954091097?text=Buenos%20d%C3%ADas%2Ftardes.%20Necesito%20justificar%20la%20inasistencia%20de%20mi%20pupilo(a).','_blank')">📝 Justificar inasistencia</button>
+<button onclick="location.href='https://cuentas.napsis.cl/'">📊 Notas y anotaciones (NAPSIS)</button>
+
+<button onclick="document.getElementById('talleres').style.display='block'">🎨 Talleres</button>
+
+<div id="talleres" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);overflow:auto;padding:20px;z-index:999">
+<div style="background:#fff;max-width:360px;width:92%;margin:16px auto;padding:14px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)">
+<h2 style="margin-top:0;text-align:center">Talleres Extraprogramáticos</h2>
+<table style="width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed">
+<tr style='background:#1f5ea8;color:white'><th style='padding:6px'>Día</th><th style='padding:6px'>Horario</th><th style='padding:6px'>Taller</th><th style='padding:6px'>Curso</th></tr>
+<tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Lunes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–18:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Fútbol Damas</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Lunes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–18:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Handbol Mixto</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Lunes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–17:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Atletismo</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>3° y 4°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Martes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–18:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Básquetbol</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Martes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:30–17:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Voleibol</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Martes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>13:30–14:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Gimnasia Artística</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>1° y 2°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Miércoles</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–18:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Fútbol Varones</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>5° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Miércoles</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–17:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Folclore</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Miércoles</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–17:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Atletismo</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>3° y 4°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Jueves</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–18:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Básquetbol</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Jueves</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>13:30–14:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Gimnasia Artística</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>1° y 2°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Viernes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>14:00–15:30</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Fútbol Femenino Selección</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr><tr><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Viernes</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>16:00–17:00</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>Voleibol</td><td style='border:1px solid #ddd;padding:5px;word-wrap:break-word;overflow-wrap:anywhere;vertical-align:top'>4° a 8°</td></tr></table><div style='text-align:center;margin-top:14px'><button onclick="document.getElementById('talleres').style.display='none'">Cerrar</button></div></div></div>
+<button onclick="window.open('https://wwwfs.mineduc.cl/Archivos/infoescuelas/documentos/10704/ReglamentodeConvivencia10704.pdf','_blank')">📘 Reglamento Interno</button>
+<footer>
+<p><strong>📣 Infórmese de todas las novedades en nuestras redes sociales oficiales:</strong></p>
+<div class="social">
+<a href="https://www.facebook.com/share/1CuNAWXB9v/" target="_blank"><img src="https://cdn.simpleicons.org/facebook/1877F2">Facebook</a>
+<a href="https://www.instagram.com/escuela.alborada.oficial?igsh=MTZnc2hwY3d5MmJkbw==" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F">Instagram</a>
+<a href="https://www.tiktok.com/@escuela.alborada.oficial?_r=1&_t=ZS-98I4LhcmMKO" target="_blank"><img src="https://cdn.simpleicons.org/tiktok/000000">TikTok</a>
+</div>
+</footer>
+</main>
+</body>
+</html>
